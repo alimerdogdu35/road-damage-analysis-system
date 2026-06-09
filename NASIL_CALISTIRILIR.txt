@@ -1,0 +1,25 @@
+YOL HASARI TESPİT SİSTEMİ V4 - HIZLI KURULUM
+
+1) Klasöre gir:
+cd yol-cukuru-bozuk-yol-tespit-sistemi
+
+2) Paketleri kur:
+pip install -r requirements.txt
+
+3) Veri setini kontrol et:
+python scripts/check_dataset.py
+
+4) Dashboard'u aç:
+streamlit run app/app.py
+
+5) Model eğitimi:
+Mac M1/M2/M3:
+python scripts/train_yolo.py --epochs 40 --batch 4 --imgsz 640 --device mps --copy-best
+
+CPU:
+python scripts/train_yolo.py --epochs 30 --batch 4 --imgsz 512 --device cpu --copy-best
+
+6) Eğitim bittikten sonra dashboard'u yeniden başlat:
+CTRL + C
+streamlit run app/app.py
+

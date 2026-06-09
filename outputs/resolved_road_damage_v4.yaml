@@ -1,0 +1,5 @@
+path: /Users/alimcanerdogdu/Downloads/yol-cukuru-bozuk-yol-tespit-sistemi/data/road_damage_v4
+train: images/train
+val: images/val
+names:
+  0: road_damage

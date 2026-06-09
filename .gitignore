@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Env
+.venv/
+venv/
+
+# Training Outputs
+runs/
+
+# Models
+models/*.pt
+
+# Environment Variables
+.env
+
+# Mac
+.DS_Store
+
+# Streamlit Cache
+.streamlit/secrets.toml
